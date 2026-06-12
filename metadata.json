@@ -1,0 +1,6 @@
+{
+  "name": "Z Raporu Otomasyonu",
+  "description": "Yapay zeka entegrasyonlu ve otomatik mizan denetimli Z raporu veri çıkarma, doğrulama ve Excel aktarma uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
